@@ -672,7 +672,6 @@ def render_brand_html() -> str:
         'stroke="#D62839" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'
         "</svg>"
         '<span>FedHeart</span>'
-        '<span class="ekg-brand-sub">FedAvg · 4 RS</span>'
         "</div>"
     )
 
