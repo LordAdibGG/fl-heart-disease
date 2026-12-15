@@ -1,0 +1,16 @@
+client,split,n_seeds,n_total,kelas_0_min,kelas_0_max,kelas_1_min,kelas_1_max,peringatan_aturan_7
+cleveland,train,5,212,115,115,97,97,TIDAK
+cleveland,val,5,45,24,24,21,21,TIDAK
+cleveland,test,5,46,25,25,21,21,TIDAK
+hungarian,train,5,205,131,131,74,74,TIDAK
+hungarian,val,5,44,28,28,16,16,TIDAK
+hungarian,test,5,44,28,28,16,16,TIDAK
+switzerland,train,5,86,6,6,80,80,TIDAK
+switzerland,val,5,18,1,1,17,17,YA
+switzerland,test,5,19,1,1,18,18,YA
+va_long_beach,train,5,139,36,36,103,103,TIDAK
+va_long_beach,val,5,30,7,7,23,23,TIDAK
+va_long_beach,test,5,30,8,8,22,22,TIDAK
+GLOBAL_GABUNGAN,train,5,642,288,288,354,354,TIDAK
+GLOBAL_GABUNGAN,val,5,137,60,60,77,77,TIDAK
+GLOBAL_GABUNGAN,test,5,139,62,62,77,77,TIDAK

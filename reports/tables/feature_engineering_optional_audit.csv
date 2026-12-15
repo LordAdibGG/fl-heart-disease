@@ -1,0 +1,9 @@
+client,fitur_turunan,n_valid,persen_missing,mean,std,min,max
+cleveland,hr_pct_max,303,0.0,0.9034,0.1281,0.4641,1.1747
+cleveland,rpp,303,0.0,19.6835,3.9144,8.52,37.44
+hungarian,hr_pct_max,292,0.34,0.8065,0.1245,0.4881,1.0542
+hungarian,rpp,292,0.34,18.3723,3.65,10.0,32.4
+switzerland,hr_pct_max,122,0.81,0.7375,0.1527,0.355,1.1166
+switzerland,rpp,121,1.63,15.6975,3.9344,7.79,28.0
+va_long_beach,hr_pct_max,146,26.63,0.7651,0.1343,0.4259,1.0909
+va_long_beach,rpp,142,28.64,16.5585,3.7973,8.48,28.5

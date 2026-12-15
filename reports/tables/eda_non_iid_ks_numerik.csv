@@ -1,0 +1,37 @@
+fitur,client_1,client_2,n_1,n_2,ks_stat,p_value,p_bonferroni_6pair,signifikan_alpha_0_05
+age,cleveland,hungarian,303,294,0.3554,2.8165e-17,1.6899e-16,Ya
+age,cleveland,switzerland,303,123,0.0839,0.53543,1.0,Tidak
+age,cleveland,va_long_beach,303,200,0.2619,8.9657e-08,5.3794e-07,Ya
+age,hungarian,switzerland,294,123,0.4066,2.2093e-13,1.3256e-12,Ya
+age,hungarian,va_long_beach,294,200,0.5927,1.9936e-39,1.1962e-38,Ya
+age,switzerland,va_long_beach,123,200,0.2152,0.0013993,0.0083956,Ya
+trestbps,cleveland,hungarian,303,293,0.0622,0.58032,1.0,Tidak
+trestbps,cleveland,switzerland,303,121,0.159,0.022437,0.13462,Tidak
+trestbps,cleveland,va_long_beach,303,144,0.1016,0.24447,1.0,Tidak
+trestbps,hungarian,switzerland,293,121,0.2009,0.0016396,0.0098374,Ya
+trestbps,hungarian,va_long_beach,293,144,0.1044,0.22249,1.0,Tidak
+trestbps,switzerland,va_long_beach,121,144,0.1986,0.0091868,0.055121,Tidak
+chol,cleveland,hungarian,303,271,0.0591,0.66985,1.0,Tidak
+chol,cleveland,switzerland,303,123,1.0,3.0087e-110,1.8052e-109,Ya
+chol,cleveland,va_long_beach,303,193,0.2783,1.4987e-08,8.9922e-08,Ya
+chol,hungarian,switzerland,271,123,1.0,2.7017e-105,1.621e-104,Ya
+chol,hungarian,va_long_beach,271,193,0.2539,6.8698e-07,4.1219e-06,Ya
+chol,switzerland,va_long_beach,123,193,0.7461,1.8741e-41,1.1245e-40,Ya
+thalach,cleveland,hungarian,303,293,0.2614,1.85e-09,1.11e-08,Ya
+thalach,cleveland,switzerland,303,122,0.4642,1.5819e-17,9.4915e-17,Ya
+thalach,cleveland,va_long_beach,303,147,0.516,1.2006e-24,7.2036e-24,Ya
+thalach,hungarian,switzerland,293,122,0.3301,7.8392e-09,4.7035e-08,Ya
+thalach,hungarian,va_long_beach,293,147,0.3186,2.4442e-09,1.4665e-08,Ya
+thalach,switzerland,va_long_beach,122,147,0.0839,0.69426,1.0,Tidak
+oldpeak,cleveland,hungarian,303,294,0.3161,1.0448e-13,6.269e-13,Ya
+oldpeak,cleveland,switzerland,303,117,0.1263,0.12242,0.73449,Tidak
+oldpeak,cleveland,va_long_beach,303,144,0.2238,8.8162e-05,0.00052897,Ya
+oldpeak,hungarian,switzerland,294,117,0.1899,0.004014,0.024084,Ya
+oldpeak,hungarian,va_long_beach,294,144,0.3581,1.496e-11,8.9759e-11,Ya
+oldpeak,switzerland,va_long_beach,117,144,0.258,0.000281,0.001686,Ya
+chol (nilai > 0),cleveland,hungarian,303,271,0.0591,0.66985,1.0,Tidak
+chol (nilai > 0),cleveland,switzerland,303,0,,,,Tidak dapat diuji (sampel kosong)
+chol (nilai > 0),cleveland,va_long_beach,303,144,0.1241,0.089053,0.53432,Tidak
+chol (nilai > 0),hungarian,switzerland,271,0,,,,Tidak dapat diuji (sampel kosong)
+chol (nilai > 0),hungarian,va_long_beach,271,144,0.1023,0.25584,1.0,Tidak
+chol (nilai > 0),switzerland,va_long_beach,0,144,,,,Tidak dapat diuji (sampel kosong)

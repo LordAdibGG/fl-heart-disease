@@ -1,0 +1,5 @@
+client,institusi,n_sampel,proporsi_total_persen,n_kelas_0,n_kelas_1,proporsi_positif_persen,total_sel_fitur,sel_missing_fitur,persen_missing_fitur,baris_lengkap_tanpa_nan,persen_baris_lengkap,baris_duplikat_persis,chol_bernilai_0,trestbps_bernilai_0
+cleveland,Cleveland Clinic Foundation,303,32.93,164,139,45.87,3939,6,0.15,297,98.02,0,0,0
+hungarian,"Hungarian Institute of Cardiology, Budapest",294,31.96,188,106,36.05,3822,781,20.43,1,0.34,1,0,0
+switzerland,"University Hospital, Zurich, Switzerland",123,13.37,8,115,93.5,1599,273,17.07,0,0.0,0,123,0
+va_long_beach,"V.A. Medical Center, Long Beach",200,21.74,51,149,74.5,2600,698,26.85,1,0.5,1,49,1

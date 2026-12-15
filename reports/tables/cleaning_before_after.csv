@@ -1,0 +1,5 @@
+client,institusi,baris_sebelum,baris_sesudah,duplikat_dihapus,nan_fitur_sebelum,persen_nan_sebelum,nan_fitur_sesudah,persen_nan_sesudah,chol_0_sebelum,chol_0_sesudah,trestbps_0_sebelum,trestbps_0_sesudah,ca_invalid_sebelum,ca_invalid_sesudah,kelas_0_sebelum,kelas_0_sesudah,kelas_1_sebelum,kelas_1_sesudah
+cleveland,Cleveland Clinic Foundation,303,303,0,6,0.15,6,0.15,0,0,0,0,0,0,164,164,139,139
+hungarian,"Hungarian Institute of Cardiology, Budapest",294,293,1,781,20.43,778,20.43,0,0,0,0,1,0,188,187,106,106
+switzerland,"University Hospital, Zurich, Switzerland",123,123,0,273,17.07,396,24.77,123,0,0,0,0,0,8,8,115,115
+va_long_beach,"V.A. Medical Center, Long Beach",200,199,1,698,26.85,745,28.8,49,0,1,0,0,0,51,51,149,148

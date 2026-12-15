@@ -1,0 +1,6 @@
+fitur_numerik,total_n_train_valid,mean_global_federated_train,std_global_federated_train,sumber_agregasi
+age,642,53.4486,9.2648,"Agregasi (n, sum, sum_sq) dari TRAIN 4 client (val & test tidak disentuh)"
+trestbps,597,131.3702,18.1338,"Agregasi (n, sum, sum_sq) dari TRAIN 4 client (val & test tidak disentuh)"
+chol,503,250.7058,60.739,"Agregasi (n, sum, sum_sq) dari TRAIN 4 client (val & test tidak disentuh)"
+thalach,601,137.7488,25.5103,"Agregasi (n, sum, sum_sq) dari TRAIN 4 client (val & test tidak disentuh)"
+oldpeak,600,0.8457,1.076,"Agregasi (n, sum, sum_sq) dari TRAIN 4 client (val & test tidak disentuh)"

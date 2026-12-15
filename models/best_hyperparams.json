@@ -1,0 +1,37 @@
+{
+  "selection_criterion": "Global Validation Loss terendah pada SEED=42 (data test tidak disentuh)",
+  "fedavg_best": {
+    "local_epochs": 1,
+    "lr": 0.005,
+    "batch_size": 16,
+    "max_rounds": 40,
+    "patience": 8,
+    "best_val_loss": 0.3817,
+    "best_round_seed42": 6
+  },
+  "centralized_best": {
+    "lr": 0.005,
+    "batch_size": 16,
+    "max_epochs": 120,
+    "patience": 12,
+    "best_val_loss": 0.3297,
+    "best_epoch_seed42": 3
+  },
+  "local_only_used": {
+    "lr": 0.005,
+    "batch_size": 16,
+    "max_epochs": 120,
+    "patience": 12
+  },
+  "fedprox_mu_values": [
+    0.01,
+    0.1
+  ],
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2024
+  ]
+}

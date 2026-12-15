@@ -1,0 +1,6 @@
+client,vif_age,vif_trestbps,vif_chol,vif_thalach,vif_oldpeak
+cleveland,1.3465,1.1319,1.0592,1.3233,1.1749
+hungarian,1.2985,1.1166,1.0244,1.3618,1.1512
+switzerland,1.2723,1.193,,1.1743,1.0829
+va_long_beach,1.1231,1.1276,1.0023,1.0496,1.0791
+REFERENSI_GABUNGAN,1.2513,1.1022,1.0133,1.1814,1.1391

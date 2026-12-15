@@ -1,0 +1,16 @@
+# Dependensi inti proyek Federated Learning Heart Disease (Python 3.10+, CPU)
+# Catatan: Untuk instalasi PyTorch khusus CPU yang ringan, gunakan:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# lalu:
+#   pip install -r requirements.txt
+
+numpy>=1.26.4
+pandas>=2.2.0
+scipy>=1.12.0
+scikit-learn>=1.4.2
+torch>=2.2.0
+matplotlib>=3.8.4
+seaborn>=0.13.2
+streamlit>=1.36.0
+joblib>=1.3.2
+pytest>=8.0.0

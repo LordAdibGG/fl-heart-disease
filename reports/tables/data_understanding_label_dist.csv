@@ -1,0 +1,6 @@
+client,institusi,n_baris,num_0,num_1,num_2,num_3,num_4,uci_expected,validasi_uci,target_0_negatif,target_1_positif,persen_negatif,persen_positif
+cleveland,Cleveland Clinic Foundation,303,164,55,36,35,13,"[164, 55, 36, 35, 13]",COCOK,164,139,54.13,45.87
+hungarian,"Hungarian Institute of Cardiology, Budapest",294,188,37,26,28,15,"[188, 37, 26, 28, 15]",COCOK,188,106,63.95,36.05
+switzerland,"University Hospital, Zurich, Switzerland",123,8,48,32,30,5,"[8, 48, 32, 30, 5]",COCOK,8,115,6.5,93.5
+va_long_beach,"V.A. Medical Center, Long Beach",200,51,56,41,42,10,"[51, 56, 41, 42, 10]",COCOK,51,149,25.5,74.5
+TOTAL_4_CLIENT,Gabungan 4 Institusi (Referensi Statistik),920,411,196,135,135,43,"[411, 196, 135, 135, 43]",COCOK,411,509,44.67,55.33
